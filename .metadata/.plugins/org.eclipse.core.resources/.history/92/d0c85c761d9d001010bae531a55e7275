@@ -1,0 +1,5 @@
+ackage cloning;
+
+public class cloneNotSupportedException extends Exception {
+
+}

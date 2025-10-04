@@ -1,0 +1,20 @@
+package cloning;
+
+public class Course {
+	
+	String c1;
+	String c2;
+	String c3;
+	public Course(String s1, String s2, String s3) {
+		super();
+		this.c1 = s1;
+		this.c2 = s2;
+		this.c3 = s3;
+	}
+	@Override
+	public String toString() {
+		return "Course [c1=" + c1 + ", c2=" + c2 + ", c3=" + c3 + "]";
+	}
+	
+
+}

@@ -1,0 +1,7 @@
+package cloning;
+
+public class Student extends Object implements Cloneable {
+	
+	private int rollNo 
+
+}

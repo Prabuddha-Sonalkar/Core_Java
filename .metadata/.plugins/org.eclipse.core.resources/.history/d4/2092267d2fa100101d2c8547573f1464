@@ -1,0 +1,28 @@
+package session6Assign;
+
+public class OneBHK {
+	
+	private int roomArea;
+	private int hallArea;
+	private int price;
+	
+	public OneBHK() {}
+	
+	
+	
+	public OneBHK(int roomArea, int hallArea, int price) {
+		super();
+		this.roomArea = roomArea;
+		this.hallArea = hallArea;
+		this.price = price;
+	}
+	
+	
+	public String show()
+	{
+		return "OneBHK= [";
+	}
+	
+	
+
+}

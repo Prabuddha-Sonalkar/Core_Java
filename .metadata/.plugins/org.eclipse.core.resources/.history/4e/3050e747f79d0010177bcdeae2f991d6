@@ -1,0 +1,24 @@
+package session7;
+
+import java.io.FileOutputStream;
+
+public class FileOutPut {
+	
+	public static void main(String[] args) {
+		FileOutputStream fos=null;
+		try {
+			fos=new FileOutputStream("abc.txt");
+			String s="My name is ps";
+			byte[] b=s.getBytes();
+			fos.write(b);
+			System.out.println("Success");
+		}catch(Exception e) {
+			System.out.println("In Catch"+e);
+		}finally {
+			System.out.println("Clean up code");
+			fos.close();
+		}
+	}
+	
+
+}

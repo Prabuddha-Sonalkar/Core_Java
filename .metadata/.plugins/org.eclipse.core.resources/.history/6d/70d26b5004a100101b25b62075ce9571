@@ -1,0 +1,49 @@
+package session3Assign;
+
+import java.util.Scanner;
+class MathOperation2{
+ void multiply(int a,int b){
+  System.out.println("Multiplication of 2 integers = "+(a*b));
+ }
+ void multiply(float a,float b,float c){
+  System.out.println("Multiplication of 3 floats = "+(a*b*c));
+ }
+ void multiply(int arr[]){
+  int prod=1;
+  for(int i=0;i<arr.length;i++){
+   prod=prod*arr[i];
+  }
+  System.out.println("Multiplication of array elements = "+prod);
+ }
+ void multiply(double a,int b){
+  System.out.println("Multiplication of double and int = "+(a*b));
+ }
+ public static void main(String args[]){
+Scanner sc=new Scanner(System.in);
+ MathOperation m=new MathOperation();
+ System.out.print("Enter 2 integers : ");
+ int x=sc.nextInt();
+ int y=sc.nextInt();
+ m.multiply(x,y);
+ 
+ System.out.print("Enter 3 floats : ");
+ float f1=sc.nextFloat();
+ float f2=sc.nextFloat();
+ float f3=sc.nextFloat();
+ m.multiply(f1,f2,f3);
+ 
+ System.out.print("Enter size of array : ");
+ int n=sc.nextInt();
+ int arr[]=new int[n];
+ System.out.println("Enter array elements : ");
+ for(int i=0;i<n;i++){
+  arr[i]=sc.nextInt();
+ }
+ m.multiply(arr);
+ 
+ System.out.print("Enter double and integer : ");
+ double d=sc.nextDouble();
+ int i1=sc.nextInt();
+ m.multiply(d,i1);
+ }
+}

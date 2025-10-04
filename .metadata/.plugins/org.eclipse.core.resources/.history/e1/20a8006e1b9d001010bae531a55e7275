@@ -1,0 +1,8 @@
+package session6;
+
+public class Factorial {
+	public void fact(int b) {
+		
+	}
+
+}
